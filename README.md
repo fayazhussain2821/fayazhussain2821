@@ -60,7 +60,7 @@
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ Computer Vision & Deep Learn│ PyTorch, YOLOv8, ByteTrack, PaddleOCR, OpenCV, Scikit-learn │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux    │
+│ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux                         │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ MLOps, Backend & Testing    │ FastAPI, Docker, pytest, GitHub Actions CI, Pandas, NumPy,  │
 │                             │ SciPy, Azure AI (AI-900), AWS Cloud & ML Foundations        │
