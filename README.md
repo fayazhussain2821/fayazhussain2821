@@ -23,10 +23,7 @@
 ### 💡 Profile
 
 - 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (2025-Present) & B.Tech in CSE (Artificial Intelligence) from **SVR College of Engineering** (2021-2024).
-- 🤖 **Agentic AI & LLM Systems:** Engineering deterministic LLM agents using **LangGraph state machines** and standardizing multi-tool execution over the **Model Context Protocol (MCP)**.
-- 🔬 **Fine-Tuning & Evaluation Rigor:** Parameter-efficient fine-tuning (**PEFT / 4-bit QLoRA / LoRA**) on open-source LLMs (TinyLlama, GPT-2) with normalized evaluation protocols and empirical telemetry modeling.
-- 👁️ **Computer Vision & Video Analytics:** Architecting end-to-end video pipelines with **YOLOv8**, multi-object tracking (**ByteTrack**), and **PaddleOCR** with automated CI/CD and comprehensive `pytest` testing.
-- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*) / Intern / Junior** role in **Applied AI / Machine Learning** in the Rhein-Main area or remote.
+- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*) / Intern / Junior** role in **Applied AI / Machine Learning.**
 
 ---
 
@@ -63,7 +60,7 @@
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ Computer Vision & Deep Learn│ PyTorch, YOLOv8, ByteTrack, PaddleOCR, OpenCV, Scikit-learn │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux, C++ (Fundamentals)     │
+│ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux    │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ MLOps, Backend & Testing    │ FastAPI, Docker, pytest, GitHub Actions CI, Pandas, NumPy,  │
 │                             │ SciPy, Azure AI (AI-900), AWS Cloud & ML Foundations        │
@@ -130,7 +127,7 @@
 - 🔶 **AWS Academy Graduate:** AWS Machine Learning Foundations & AWS Cloud Foundations
 - 🔵 **IBM:** Artificial Intelligence Fundamentals
 - 📚 **TU Darmstadt Relevant Coursework:** Deep Learning, Natural Language Processing (NLP), Computer Vision, Multimodal AI, Robot Learning
-- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2, Limited Working & Ongoing) &nbsp;|&nbsp; **Telugu** (Native) &nbsp;|&nbsp; **Hindi** (Native) &nbsp;|&nbsp; **Urdu** (Native)
+- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2, Limited Working & Ongoing) &nbsp;|&nbsp; **Telugu** &nbsp;|&nbsp; **Hindi** &nbsp;|&nbsp; **Urdu**
 
 ---
 
