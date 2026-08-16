@@ -1,0 +1,12 @@
+# Never commit personal documents — this folder holds resumes, including
+# another person's, with their phone number and email.
+*.pdf
+
+# MkDocs build output
+site/
+
+# Environment
+.venv/
+__pycache__/
+
+.DS_Store
