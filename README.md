@@ -27,49 +27,27 @@
 
 ---
 
-### 💼 Experience Highlights
-
-<table width="100%">
-  <tr>
-    <td width="100%">
-      <h3>🤖 Independent & Freelance &nbsp;·&nbsp; <small>Applied AI & Agentic Systems Developer</small></h3>
-      <p><code>Apr 2026 - Present</code> | 📍 <em>Darmstadt, Germany</em> &nbsp;|&nbsp; <b>Agentic Systems & Empirical ML</b></p>
-      <ul>
-        <li><b>Deterministic Agent Architecture (LangGraph):</b> Engineered an autonomous F1 race-strategy agent orchestrated as an explicit <b>LangGraph</b> state machine with deterministic transitions, replacing stochastic prompt loops with inspectable and replayable decision pathways.</li>
-        <li><b>Model Context Protocol (MCP) Integration:</b> Exposed deep analysis capabilities as tools over the <b>Model Context Protocol (MCP)</b>, enabling modular and standardized toolset interoperability across any MCP-compliant client interface.</li>
-        <li><b>Empirical Telemetry Modeling:</b> Ingested real-time session telemetry via <b>FastF1</b> and fitted non-linear tyre degradation curves per compound and stint, deriving strategic pit recommendations directly from mathematical models.</li>
-        <li><b>Data Cleaning & Quality Gate:</b> Designed telemetry cleaning pipelines filtering safety-car and glitched laps, enforcing validation gates by automatically flagging low-confidence regression fits (<code>R² < 0.5</code>).</li>
-      </ul>
-      <p>
-        <code>LangGraph</code> · <code>MCP</code> · <code>Python</code> · <code>PyTorch</code> · <code>FastF1</code> · <code>SciPy</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Docker</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🛠️ Tech Stack
 
 ```
 ┌─────────────────────────────┬─────────────────────────────────────────────────────────────┐
 │ Category                    │ Technologies & Tools                                        │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Agentic AI & LLMs           │ LangGraph, Model Context Protocol (MCP), PEFT, QLoRA, LoRA, │
-│                             │ Hugging Face Transformers, Claude Code, Gradio, RAG         │
+│ LLMs & RAG                  │ RAG, PEFT, QLoRA, LoRA, Hugging Face Transformers, Gradio,  │
+│                             │ Qdrant, DuckDB, Claude Code                                 │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ Computer Vision & Deep Learn│ PyTorch, YOLOv8, ByteTrack, PaddleOCR, OpenCV, Scikit-learn │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
 │ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux                         │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ MLOps, Backend & Testing    │ FastAPI, Docker, pytest, GitHub Actions CI, Pandas, NumPy,  │
+│ MLOps, Backend & Testing    │ FastAPI, pytest, GitHub Actions CI, Pandas, NumPy,          │
 │                             │ SciPy, Azure AI (AI-900), AWS Cloud & ML Foundations        │
 └─────────────────────────────┴─────────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
   <br/>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,docker,githubactions,linux,bash,postgres,azure,aws,git&perline=14" alt="Tech Stack Icons"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,githubactions,linux,bash,postgres,azure,aws,git&perline=14" alt="Tech Stack Icons"/>
 </div>
 
 ---
@@ -93,7 +71,7 @@
     <td width="50%" valign="top">
       <h4 align="center">🔬 Medical Q&A Fine-Tuning (PEFT)</h4>
       <p align="justify">
-        Controlled empirical study comparing <b>LoRA</b> and <b>4-bit QLoRA</b> fine-tuning on open-source LLMs (TinyLlama-1.1B, GPT-2). Established loss-normalized byte evaluation metrics, reduced GPU VRAM by 65%, and shipped an interactive <b>Gradio</b> web app and Hugging Face weights.
+        Controlled empirical study comparing <b>LoRA</b> and <b>4-bit QLoRA</b> fine-tuning on open-source LLMs (TinyLlama-1.1B, GPT-2). Established loss-normalized byte evaluation metrics and shipped an interactive <b>Gradio</b> web app and Hugging Face weights.
       </p>
       <p align="center">
         <code>PyTorch</code> · <code>PEFT / QLoRA</code> · <code>Transformers</code> · <code>Gradio</code>
@@ -105,15 +83,15 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4 align="center">🏎️ AI Race Engineer: F1 Pit-Stop Strategy Agent</h4>
+      <h4 align="center">📚 Multimodal RAG</h4>
       <p align="justify">
-        Deterministic race-strategy agent orchestrated as a <b>LangGraph</b> state machine. Ingests session telemetry via <b>FastF1</b>, fits empirical tyre degradation curves ($R^2 \ge 0.85$), and exposes analysis tools over the <b>Model Context Protocol (MCP)</b> for inspectable, replayable strategic decisions.
+        RAG pipeline that parses PDFs with <b>Docling</b>, indexes them in <b>Qdrant</b> and BM25, and answers with citations to the file, page and section, run end to end with a local model through <b>Ollama</b>. Also includes query routing and sandboxed text-to-SQL on <b>DuckDB</b>, with 568 passing tests.
       </p>
       <p align="center">
-        <code>LangGraph</code> · <code>Model Context Protocol (MCP)</code> · <code>FastF1</code> · <code>SciPy</code> · <code>Python</code>
+        <code>FastAPI</code> · <code>Qdrant</code> · <code>DuckDB</code> · <code>sqlglot</code> · <code>Streamlit</code> · <code>Pytest</code>
       </p>
       <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821"><b>View Project Repository</b></a>
+        🔗 <a href="https://github.com/fayazhussain2821/multimodal-rag"><b>View Repository</b></a>
       </p>
     </td>
   </tr>
