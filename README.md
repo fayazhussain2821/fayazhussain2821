@@ -22,8 +22,9 @@
 
 ### 💡 Profile
 
-- 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (2025-Present) & B.Tech in CSE (Artificial Intelligence) from **SVR College of Engineering** (2021-2024).
-- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*) / Intern / Junior** role in **Applied AI / Machine Learning.**
+- 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (Oct 2025–Present) and B.Tech in Computer Science (Artificial Intelligence) from **SVR College of Engineering** (2021–2024).
+- 🛠️ **Focus:** Applied Generative AI: multimodal RAG, parameter-efficient fine-tuning (PEFT), LangGraph, MCP, and computer vision pipelines, shipped with FastAPI, pytest, and CI.
+- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*)** role in **ML / Applied AI.**
 
 ---
 
@@ -33,21 +34,20 @@
 ┌─────────────────────────────┬─────────────────────────────────────────────────────────────┐
 │ Category                    │ Technologies & Tools                                        │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ LLMs & RAG                  │ RAG, PEFT, QLoRA, LoRA, Hugging Face Transformers, Gradio,  │
-│                             │ Qdrant, DuckDB, Claude Code                                 │
+│ Languages & Core            │ Python, Bash/Shell, SQL, Git, Linux                         │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Computer Vision & Deep Learn│ PyTorch, YOLOv8, ByteTrack, PaddleOCR, OpenCV, Scikit-learn │
+│ LLMs & RAG                  │ RAG, PEFT, LangGraph, MCP, Hugging Face, Claude Code        │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Languages & Systems         │ Python, SQL, Bash/Shell, Git, Linux                         │
+│ Computer Vision & ML        │ PyTorch, YOLOv8, PaddleOCR, OpenCV, Scikit-learn            │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ MLOps, Backend & Testing    │ FastAPI, pytest, GitHub Actions CI, Pandas, NumPy,          │
-│                             │ SciPy, Azure AI (AI-900), AWS Cloud & ML Foundations        │
+│ Data, MLOps & Testing       │ pandas, NumPy, SciPy, Qdrant, DuckDB, pytest,               │
+│                             │ GitHub Actions CI, FastAPI, Azure                           │
 └─────────────────────────────┴─────────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
   <br/>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,githubactions,linux,bash,postgres,azure,aws,git&perline=14" alt="Tech Stack Icons"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,githubactions,linux,bash,azure,aws,git&perline=11" alt="Tech Stack Icons"/>
 </div>
 
 ---
@@ -57,9 +57,35 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <h4 align="center">📚 Multimodal RAG</h4>
+      <p align="justify">
+        RAG pipeline that parses PDFs with <b>Docling</b>, indexes them in <b>Qdrant</b> and BM25, and answers with citations to the file, page, and section. Runs end to end on real PDFs with a local <b>Qwen</b> model through <b>Ollama</b>. Also includes query routing and sandboxed text-to-SQL on <b>DuckDB</b>, with 568 passing tests.
+      </p>
+      <p align="center">
+        <code>FastAPI</code> · <code>Qdrant</code> · <code>DuckDB</code> · <code>sqlglot</code> · <code>Streamlit</code> · <code>Pytest</code>
+      </p>
+      <p align="center">
+        🔗 <a href="https://github.com/fayazhussain2821/multimodal-rag"><b>View Repository</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">📄 AI Document Triage</h4>
+      <p align="justify">
+        Classification step inside a <b>Camunda 8</b> process. A local <b>Qwen2.5</b> model through <b>Ollama</b> labels documents as invoice, complaint, or other, checks the JSON against a schema, and sends low-confidence cases to a human reviewer before routing.
+      </p>
+      <p align="center">
+        <code>Camunda 8</code> · <code>Ollama</code> · <code>Qwen2.5</code> · <code>Python</code>
+      </p>
+      <p align="center">
+        🔗 <a href="https://github.com/fayazhussain2821/camunda-ai-document-triage"><b>View Repository</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4 align="center">🚗 Automatic License Plate Recognition</h4>
       <p align="justify">
-        End-to-end video ANPR pipeline integrating <b>YOLOv8</b> detection, multi-object tracking, and <b>PaddleOCR</b>. Implemented temporal majority voting to eliminate OCR flicker, modular syntax grammars for Germany/EU formats, and automated <b>GitHub Actions CI</b> with <code>pytest</code> suites.
+        End-to-end video ANPR pipeline integrating <b>YOLOv8</b> detection, multi-object tracking, and <b>PaddleOCR</b>. Temporal majority voting removes OCR flicker, and per-country syntax grammars cover <b>Germany, India, and Poland</b>. Packaged as a CLI with <b>GitHub Actions CI</b> and <code>pytest</code>.
       </p>
       <p align="center">
         <code>YOLOv8</code> · <code>PaddleOCR</code> · <code>OpenCV</code> · <code>Pytest</code> · <code>CI/CD</code>
@@ -71,27 +97,13 @@
     <td width="50%" valign="top">
       <h4 align="center">🔬 Medical Q&A Fine-Tuning (PEFT)</h4>
       <p align="justify">
-        Controlled empirical study comparing <b>LoRA</b> and <b>4-bit QLoRA</b> fine-tuning on open-source LLMs (TinyLlama-1.1B, GPT-2). Established loss-normalized byte evaluation metrics and shipped an interactive <b>Gradio</b> web app and Hugging Face weights.
+        Controlled study comparing <b>LoRA</b> and <b>4-bit QLoRA</b> on open-source LLMs (TinyLlama-1.1B, GPT-2). Loss-normalized byte metrics for cross-architecture comparison, with a <b>Gradio</b> app and model weights on Hugging Face.
       </p>
       <p align="center">
         <code>PyTorch</code> · <code>PEFT / QLoRA</code> · <code>Transformers</code> · <code>Gradio</code>
       </p>
       <p align="center">
         🔗 <a href="https://github.com/fayazhussain2821/llm-finetuning-medqa"><b>View Repository</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4 align="center">📚 Multimodal RAG</h4>
-      <p align="justify">
-        RAG pipeline that parses PDFs with <b>Docling</b>, indexes them in <b>Qdrant</b> and BM25, and answers with citations to the file, page and section, run end to end with a local model through <b>Ollama</b>. Also includes query routing and sandboxed text-to-SQL on <b>DuckDB</b>, with 568 passing tests.
-      </p>
-      <p align="center">
-        <code>FastAPI</code> · <code>Qdrant</code> · <code>DuckDB</code> · <code>sqlglot</code> · <code>Streamlit</code> · <code>Pytest</code>
-      </p>
-      <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821/multimodal-rag"><b>View Repository</b></a>
       </p>
     </td>
   </tr>
@@ -105,7 +117,7 @@
 - 🔶 **AWS Academy Graduate:** AWS Machine Learning Foundations & AWS Cloud Foundations
 - 🔵 **IBM:** Artificial Intelligence Fundamentals
 - 📚 **TU Darmstadt Relevant Coursework:** Deep Learning, Natural Language Processing (NLP), Computer Vision, Multimodal AI, Robot Learning
-- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2, Limited Working & Ongoing) &nbsp;|&nbsp; **Telugu** &nbsp;|&nbsp; **Hindi** &nbsp;|&nbsp; **Urdu**
+- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2, Limited Working) &nbsp;|&nbsp; **Telugu** &nbsp;|&nbsp; **Hindi** &nbsp;|&nbsp; **Urdu**
 
 ---
 
