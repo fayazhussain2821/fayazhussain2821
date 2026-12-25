@@ -22,7 +22,7 @@
 ### 💡 Profile
 
 - 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (Oct 2025–Present) and B.Tech in Computer Science (Artificial Intelligence) from **SVR Engineering College** (2021–2024).
-- 🛠️ **Focus:** Building LLM applications and measuring how well they work: multimodal RAG, fine-tuning and AI agents.
+- 🛠️ **Focus:** Turning AI ideas into tools people can use, with multimodal RAG, LLM fine-tuning, AI agents and computer vision.
 - 🎯 **Target:** Seeking a **Working Student (*Werkstudent*)** role in **AI, Machine Learning or Data**, in the Rhein-Main area or remote in Germany.
 
 ---
