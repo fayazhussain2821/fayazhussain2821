@@ -11,8 +11,8 @@
   <p align="center">
     <a href="./Fayaz_Resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-0055DA?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
     <a href="https://linkedin.com/in/fayaz-hussain-syed2821"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://fayaz-hussain-syed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
     <a href="mailto:fayazhussain2821@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://github.com/fayazhussain2821"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   </p>
 
 </div>
@@ -125,7 +125,8 @@
   <p>
     <b>Let's Connect & Build:</b> &nbsp;
     <a href="mailto:fayazhussain2821@gmail.com">fayazhussain2821@gmail.com</a> &nbsp;•&nbsp; 
-    <a href="https://linkedin.com/in/fayaz-hussain-syed2821">LinkedIn Profile</a>
+    <a href="https://linkedin.com/in/fayaz-hussain-syed2821">LinkedIn Profile</a> &nbsp;•&nbsp;
+    <a href="https://fayaz-hussain-syed.vercel.app/">Portfolio</a>
   </p>
   <sub>© 2026 Fayaz Hussain Syed · Darmstadt, Germany</sub>
 </div>
