@@ -11,7 +11,6 @@
   <p align="center">
     <a href="./Fayaz_Resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-0055DA?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
     <a href="https://linkedin.com/in/fayaz-hussain-syed2821"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://fayaz-hussain-syed-tq8teom.gamma.site/"><img src="https://img.shields.io/badge/Portfolio_Site-6C5CE7?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>
     <a href="mailto:fayazhussain2821@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
     <a href="https://github.com/fayazhussain2821"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   </p>
@@ -22,9 +21,9 @@
 
 ### 💡 Profile
 
-- 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (Oct 2025–Present) and B.Tech in Computer Science (Artificial Intelligence) from **SVR College of Engineering** (2021–2024).
-- 🛠️ **Focus:** Applied Generative AI: multimodal RAG, parameter-efficient fine-tuning (PEFT), LangGraph, MCP, and computer vision pipelines, shipped with FastAPI, pytest, and CI.
-- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*)** role in **ML / Applied AI.**
+- 🎓 **Academics:** M.Sc. in Artificial Intelligence & Machine Learning at **TU Darmstadt** (Oct 2025–Present) and B.Tech in Computer Science (Artificial Intelligence) from **SVR Engineering College** (2021–2024).
+- 🛠️ **Focus:** Building LLM applications and measuring how well they work: multimodal RAG, fine-tuning and AI agents.
+- 🎯 **Target:** Seeking a **Working Student (*Werkstudent*)** role in **AI, Machine Learning or Data**, in the Rhein-Main area or remote in Germany.
 
 ---
 
@@ -34,20 +33,21 @@
 ┌─────────────────────────────┬─────────────────────────────────────────────────────────────┐
 │ Category                    │ Technologies & Tools                                        │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Languages & Core            │ Python, Bash/Shell, SQL, Git, Linux                         │
+│ Programming                 │ Python, SQL, Bash, Git, Linux                               │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ LLMs & RAG                  │ RAG, PEFT, LangGraph, MCP, Hugging Face, Claude Code        │
+│ Generative AI & LLMs        │ RAG, AI Agents, LangGraph, MCP, PEFT, LoRA, QLoRA,          │
+│                             │ Hugging Face Transformers, LLM Evaluation                   │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Computer Vision & ML        │ PyTorch, YOLOv8, PaddleOCR, OpenCV, Scikit-learn            │
+│ Machine Learning & Data     │ PyTorch, scikit-learn, pandas, NumPy, SciPy, OpenCV         │
 ├─────────────────────────────┼─────────────────────────────────────────────────────────────┤
-│ Data, MLOps & Testing       │ pandas, NumPy, SciPy, Qdrant, DuckDB, pytest,               │
-│                             │ GitHub Actions CI, FastAPI, Azure                           │
+│ Backend & MLOps             │ FastAPI, Docker, PostgreSQL, Qdrant, Streamlit, Gradio,     │
+│                             │ pytest, GitHub Actions                                      │
 └─────────────────────────────┴─────────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
   <br/>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,githubactions,linux,bash,azure,aws,git&perline=11" alt="Tech Stack Icons"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,opencv,fastapi,docker,postgres,githubactions,linux,bash,git&perline=11" alt="Tech Stack Icons"/>
 </div>
 
 ---
@@ -57,53 +57,53 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">📚 Multimodal RAG</h4>
-      <p align="justify">
-        RAG pipeline that parses PDFs with <b>Docling</b>, indexes them in <b>Qdrant</b> and BM25, and answers with citations to the file, page, and section. Runs end to end on real PDFs with a local <b>Qwen</b> model through <b>Ollama</b>. Also includes query routing and sandboxed text-to-SQL on <b>DuckDB</b>, with 568 passing tests.
+      <h4 align="center">📚 Multimodal Hybrid RAG</h4>
+      <p>
+        Chat with a PDF, even when the answer is in a table, a chart or a scanned page. Combines <b>BM25</b> keyword search with <b>ColQwen2</b> visual search in <b>Qdrant</b>, and <b>Qwen2.5-VL</b> writes the answer. Finds a correct page in the top 5 for <b>97.6%</b> of questions on 10 new PDFs, compared with 78.7% for BM25 text search.
       </p>
       <p align="center">
-        <code>FastAPI</code> · <code>Qdrant</code> · <code>DuckDB</code> · <code>sqlglot</code> · <code>Streamlit</code> · <code>Pytest</code>
+        <code>FastAPI</code> · <code>Qdrant</code> · <code>PostgreSQL</code> · <code>Docker</code> · <code>Streamlit</code>
       </p>
       <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821/multimodal-rag"><b>View Repository</b></a>
+        🚀 <a href="https://multimodal-rag-hybrid.streamlit.app"><b>Live App</b></a> &nbsp;|&nbsp; 🔗 <a href="https://github.com/fayazhussain2821/multimodal-hybrid-rag"><b>View Repository</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">📄 AI Document Triage</h4>
-      <p align="justify">
-        Classification step inside a <b>Camunda 8</b> process. A local <b>Qwen2.5</b> model through <b>Ollama</b> labels documents as invoice, complaint, or other, checks the JSON against a schema, and sends low-confidence cases to a human reviewer before routing.
+      <h4 align="center">🔬 LLM Fine-Tuning: LoRA vs QLoRA</h4>
+      <p>
+        Fine-tuned <b>Qwen2.5-1.5B</b> on medical Q&amp;A with both methods, three training runs each, tested on 1,640 questions. QLoRA made the model <b>48% smaller</b> and used <b>18% less peak GPU memory</b>, with slightly lower quality and about 1.8 times the training time.
       </p>
       <p align="center">
-        <code>Camunda 8</code> · <code>Ollama</code> · <code>Qwen2.5</code> · <code>Python</code>
+        <code>PyTorch</code> · <code>Transformers</code> · <code>PEFT</code> · <code>QLoRA</code> · <code>Gradio</code>
       </p>
       <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821/camunda-ai-document-triage"><b>View Repository</b></a>
+        🔗 <a href="https://github.com/fayazhussain2821/llm-finetuning-medqa"><b>View Repository</b></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🚗 Automatic License Plate Recognition</h4>
-      <p align="justify">
-        End-to-end video ANPR pipeline integrating <b>YOLOv8</b> detection, multi-object tracking, and <b>PaddleOCR</b>. Temporal majority voting removes OCR flicker, and per-country syntax grammars cover <b>Germany, India, and Poland</b>. Packaged as a CLI with <b>GitHub Actions CI</b> and <code>pytest</code>.
+      <h4 align="center">🏎️ AI Race Engineer (in progress)</h4>
+      <p>
+        An AI agent that answers Formula 1 tyre and pit-stop questions using real race data. Built with <b>LangGraph</b> and <b>7 MCP tools</b>; the calculations run in Python, not in the LLM. Tested against <b>115 real pit stops</b> from three 2024 races, without using future data.
       </p>
       <p align="center">
-        <code>YOLOv8</code> · <code>PaddleOCR</code> · <code>OpenCV</code> · <code>Pytest</code> · <code>CI/CD</code>
+        <code>LangGraph</code> · <code>MCP</code> · <code>FastF1</code> · <code>SciPy</code> · <code>pytest</code>
       </p>
       <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821/Automatic-License-Plate-Recognition"><b>View Repository</b></a>
+        🔗 <a href="https://github.com/fayazhussain2821/AI_Race_Engineer"><b>View Repository</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">🔬 Medical Q&A Fine-Tuning (PEFT)</h4>
-      <p align="justify">
-        Controlled study comparing <b>LoRA</b> and <b>4-bit QLoRA</b> on open-source LLMs (TinyLlama-1.1B, GPT-2). Loss-normalized byte metrics for cross-architecture comparison, with a <b>Gradio</b> app and model weights on Hugging Face.
+      <h4 align="center">☁️ Point Cloud Generation</h4>
+      <p>
+        Group project at <b>TU Darmstadt</b>, still running. Designed and trained two <b>PointTransformerV3</b> variants with cross-attention for flow matching. Raised the average classifier accuracy of generated 2D shapes from 81.9% to <b>98.0%</b> compared with the base model.
       </p>
       <p align="center">
-        <code>PyTorch</code> · <code>PEFT / QLoRA</code> · <code>Transformers</code> · <code>Gradio</code>
+        <code>PyTorch</code> · <code>Flow Matching</code> · <code>PointTransformerV3</code>
       </p>
       <p align="center">
-        🔗 <a href="https://github.com/fayazhussain2821/llm-finetuning-medqa"><b>View Repository</b></a>
+        🔗 <a href="https://github.com/fayazhussain2821/Point-Cloud-Generation/tree/cross-attention"><b>View Repository</b></a>
       </p>
     </td>
   </tr>
@@ -117,7 +117,7 @@
 - 🔶 **AWS Academy Graduate:** AWS Machine Learning Foundations & AWS Cloud Foundations
 - 🔵 **IBM:** Artificial Intelligence Fundamentals
 - 📚 **TU Darmstadt Relevant Coursework:** Deep Learning, Natural Language Processing (NLP), Computer Vision, Multimodal AI, Robot Learning
-- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2, Limited Working) &nbsp;|&nbsp; **Telugu** &nbsp;|&nbsp; **Hindi** &nbsp;|&nbsp; **Urdu**
+- 🌐 **Languages:** **English** (Full Professional) &nbsp;|&nbsp; **German** (A2) &nbsp;|&nbsp; **Telugu** &nbsp;|&nbsp; **Hindi** &nbsp;|&nbsp; **Urdu**
 
 ---
 
@@ -125,8 +125,7 @@
   <p>
     <b>Let's Connect & Build:</b> &nbsp;
     <a href="mailto:fayazhussain2821@gmail.com">fayazhussain2821@gmail.com</a> &nbsp;•&nbsp; 
-    <a href="https://linkedin.com/in/fayaz-hussain-syed2821">LinkedIn Profile</a> &nbsp;•&nbsp;
-    <a href="https://fayaz-hussain-syed-tq8teom.gamma.site/">Interactive Portfolio</a>
+    <a href="https://linkedin.com/in/fayaz-hussain-syed2821">LinkedIn Profile</a>
   </p>
   <sub>© 2026 Fayaz Hussain Syed · Darmstadt, Germany</sub>
 </div>
